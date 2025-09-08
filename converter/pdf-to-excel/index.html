@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>PDF to Excel Dönüştürücü - PDF Converter Pro</title>
+    <meta name="description" content="PDF dosyalarınızı Excel (XLSX) formatına dönüştürün. Tabloları ve verileri koruyarak dönüştürme.">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../../assets/css/theme.css">
+    <link rel="stylesheet" href="../../assets/css/layout.css">
+    <link rel="stylesheet" href="../../assets/css/components.css">
+    <link rel="stylesheet" href="../../assets/css/converter.css">
+    <link rel="stylesheet" href="../../assets/css/pdf-to-excel.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>PDF Converter Pro</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="../../index.html" class="nav-link">Ana Sayfa</a>
+                <a href="../index.html" class="nav-link">Dönüştürücü</a>
+                <a href="../../about/index.html" class="nav-link">Hakkımızda</a>
+                <a href="../../contact/index.html" class="nav-link">İletişim</a>
+            </div>
+            <div class="nav-controls">
+                <div class="language-selector">
+                    <button class="lang-btn" id="languageBtn">
+                        <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        <span class="current-lang">TR</span>
+                    </button>
+                    <div class="lang-menu" id="langMenu">
+                        <a href="#" class="lang-option" data-lang="tr">Türkçe</a>
+                        <a href="#" class="lang-option" data-lang="en">English</a>
+                    </div>
+                </div>
+                <div class="theme-toggle">
+                    <label class="switch">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="../../index.html" class="nav-link">Ana Sayfa</a>
+        <a href="../index.html" class="nav-link">Dönüştürücü</a>
+        <a href="../../about/index.html" class="nav-link">Hakkımızda</a>
+        <a href="../../contact/index.html" class="nav-link">İletişim</a>
+    </div>
+
+    <!-- Main Content -->
+    <main class="converter-main">
+        <div class="container">
+            <!-- Header Section -->
+            <section class="converter-header">
+                <div class="header-content">
+                    <div class="conversion-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="9" y1="9" x2="15" y2="9"/>
+                            <line x1="9" y1="15" x2="15" y2="15"/>
+                            <line x1="9" y1="12" x2="15" y2="12"/>
+                        </svg>
+                    </div>
+                    <h1 class="page-title">PDF to Excel Dönüştürücü</h1>
+                    <p class="page-description">
+                        PDF dosyalarınızı Excel (XLSX) formatına dönüştürün. 
+                        Tabloları ve verileri koruyarak düzenlenebilir Excel dosyaları oluşturun.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Steps Section -->
+            <section class="steps-section">
+                <div class="steps-container">
+                    <div class="step-item active" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>PDF Yükle</h3>
+                            <p>Dosyanızı seçin veya sürükleyip bırakın</p>
+                        </div>
+                    </div>
+                    <div class="step-item" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Dönüştür</h3>
+                            <p>Excel formatına dönüştürme işlemini başlatın</p>
+                        </div>
+                    </div>
+                    <div class="step-item" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>İndir</h3>
+                            <p>Dönüştürülen Excel dosyasını indirin</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Converter Section -->
+            <section class="converter-section">
+                <div class="converter-container">
+                    <!-- Upload Area -->
+                    <div class="upload-area" id="uploadArea">
+                        <div class="upload-content">
+                            <div class="upload-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="7,10 12,15 17,10"/>
+                                    <line x1="12" y1="15" x2="12" y2="3"/>
+                                </svg>
+                            </div>
+                            <h3 class="upload-title">PDF Dosyanızı Yükleyin</h3>
+                            <p class="upload-description">
+                                Dosyanızı buraya sürükleyip bırakın veya seçmek için tıklayın
+                            </p>
+                            <div class="file-info">
+                                <p class="file-types">Desteklenen format: PDF</p>
+                                <p class="file-size">Maksimum dosya boyutu: 50 MB</p>
+                            </div>
+                            <input type="file" id="fileInput" accept=".pdf" multiple>
+                            <button class="btn btn-primary upload-btn" id="uploadBtn">
+                                <span>PDF Dosyası Seç</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- File Preview -->
+                    <div class="file-preview" id="filePreview" style="display: none;">
+                        <div class="preview-header">
+                            <h3>Yüklenen Dosyalar</h3>
+                            <button class="btn btn-secondary btn-sm" id="clearFilesBtn">Temizle</button>
+                        </div>
+                        <div class="preview-list" id="previewList">
+                            <!-- Files will be added here -->
+                        </div>
+                    </div>
+
+                    <!-- Convert Button -->
+                    <div class="convert-section" id="convertSection" style="display: none;">
+                        <div class="convert-options">
+                            <div class="option-group">
+                                <label class="option-label">Dönüştürme Seçenekleri</label>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" id="detectTables" checked>
+                                        <span class="checkmark"></span>
+                                        Tabloları otomatik algıla
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" id="preserveFormatting" checked>
+                                        <span class="checkmark"></span>
+                                        Sayı formatlarını koru
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" id="mergeCells">
+                                        <span class="checkmark"></span>
+                                        Hücreleri birleştir
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" id="extractCharts">
+                                        <span class="checkmark"></span>
+                                        Grafikleri çıkar
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-large convert-btn" id="convertBtn">
+                            <span>Excel'e Dönüştür</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Progress Section -->
+                    <div class="progress-section" id="progressSection" style="display: none;">
+                        <div class="progress-container">
+                            <div class="progress-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M21 12a9 9 0 11-6.219-8.56"/>
+                                </svg>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                            <p class="progress-text" id="progressText">Dönüştürülüyor...</p>
+                            <p class="progress-detail" id="progressDetail">PDF dosyası Excel formatına dönüştürülüyor</p>
+                        </div>
+                    </div>
+
+                    <!-- Results Section -->
+                    <div class="results-section" id="resultsSection" style="display: none;">
+                        <div class="results-container">
+                            <div class="success-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M9 12l2 2 4-4"/>
+                                    <circle cx="12" cy="12" r="10"/>
+                                </svg>
+                            </div>
+                            <h3 class="section-title">Dönüştürme Başarılı!</h3>
+                            <p class="success-message">PDF dosyanız başarıyla Excel formatına dönüştürüldü.</p>
+                            <div class="results-list" id="resultsList">
+                                <!-- Results will be added here -->
+                            </div>
+                            <div class="results-actions">
+                                <button class="btn btn-primary" id="downloadBtn">
+                                    <span>Excel Dosyasını İndir</span>
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7,10 12,15 17,10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </button>
+                                <button class="btn btn-secondary" id="newConversionBtn">
+                                    <span>Yeni Dönüştürme</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="features-container">
+                    <h2 class="section-title">PDF to Excel Özellikleri</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                    <line x1="9" y1="9" x2="15" y2="9"/>
+                                    <line x1="9" y1="15" x2="15" y2="15"/>
+                                    <line x1="9" y1="12" x2="15" y2="12"/>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Tablo Algılama</h3>
+                            <p class="feature-description">
+                                PDF'deki tabloları otomatik olarak algılar ve Excel formatına dönüştürür.
+                            </p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Veri Korunur</h3>
+                            <p class="feature-description">
+                                Sayılar, tarihler ve diğer veri tipleri orijinal formatlarında korunur.
+                            </p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M3 3h18v18H3zM9 9h6v6H9z"/>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Hücre Düzeni</h3>
+                            <p class="feature-description">
+                                Orijinal PDF'deki hücre düzeni ve sütun yapısı korunur.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>PDF Converter Pro</h4>
+                    <p>PDF dosyalarınızı kolayca dönüştürün. Güvenli, hızlı ve kullanıcı dostu.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="../../index.html">Ana Sayfa</a></li>
+                        <li><a href="../index.html">Dönüştürücü</a></li>
+                        <li><a href="../../about/index.html">Hakkımızda</a></li>
+                        <li><a href="../../contact/index.html">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Destek</h4>
+                    <ul>
+                        <li><a href="../../faq/index.html">Sıkça Sorulan Sorular</a></li>
+                        <li><a href="../../help/index.html">Yardım Merkezi</a></li>
+                        <li><a href="../../terms/index.html">Kullanım Koşulları</a></li>
+                        <li><a href="../../privacy/index.html">Gizlilik Politikası</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PDF Converter Pro. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="../../assets/js/theme.js"></script>
+    <script src="../../assets/js/language.js"></script>
+    <script src="../../assets/js/mobile.js"></script>
+    <script src="../../assets/js/pdf-to-excel.js"></script>
+</body>
+</html>

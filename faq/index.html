@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sıkça Sorulan Sorular - PDF Converter Pro</title>
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/faq.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>PDF Converter Pro</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Ana Sayfa</a>
+                <a href="../converter/index.html" class="nav-link">Dönüştürücü</a>
+                <a href="../about/index.html" class="nav-link">Hakkımızda</a>
+                <a href="../contact/index.html" class="nav-link">İletişim</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-controls">
+                <div class="language-selector">
+                    <button class="lang-btn" id="langBtn">
+                        <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        <span class="current-lang">TR</span>
+                    </button>
+                    <div class="lang-menu" id="langMenu">
+                        <a href="#" class="lang-option" data-lang="tr">Türkçe</a>
+                        <a href="#" class="lang-option" data-lang="en">English</a>
+                    </div>
+                </div>
+                <div class="theme-toggle">
+                    <label class="switch">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="../index.html" class="nav-link">Ana Sayfa</a>
+        <a href="../converter/index.html" class="nav-link">Dönüştürücü</a>
+        <a href="../about/index.html" class="nav-link">Hakkımızda</a>
+        <a href="../contact/index.html" class="nav-link">İletişim</a>
+    </div>
+
+    <!-- Main Content -->
+    <main class="faq-main">
+        <div class="container">
+            <!-- Hero Section -->
+            <div class="faq-hero">
+                <h1 class="hero-title">Sıkça Sorulan Sorular</h1>
+                <p class="hero-description">
+                    PDF Converter Pro hakkında merak ettiğiniz her şey burada
+                </p>
+            </div>
+
+            <!-- Search Section -->
+            <div class="search-section">
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="M21 21l-4.35-4.35"/>
+                    </svg>
+                    <input type="text" id="faqSearch" placeholder="Sorunuzu arayın...">
+                </div>
+            </div>
+
+            <!-- FAQ Categories -->
+            <div class="faq-categories">
+                <button class="category-btn active" data-category="all">Tümü</button>
+                <button class="category-btn" data-category="general">Genel</button>
+                <button class="category-btn" data-category="conversion">Dönüştürme</button>
+                <button class="category-btn" data-category="security">Güvenlik</button>
+                <button class="category-btn" data-category="technical">Teknik</button>
+                <button class="category-btn" data-category="billing">Faturalandırma</button>
+            </div>
+
+            <!-- FAQ Content -->
+            <div class="faq-content">
+                <!-- General Questions -->
+                <div class="faq-section" data-category="general">
+                    <h2 class="section-title">Genel Sorular</h2>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>PDF Converter Pro nedir?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>PDF Converter Pro, PDF dosyalarınızı çeşitli formatlara dönüştürmenize olanak sağlayan profesyonel bir web tabanlı hizmettir. Word, Excel, PowerPoint, resim formatlarına dönüştürme, PDF birleştirme ve sıkıştırma gibi işlemleri kolayca yapabilirsiniz.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Hizmetiniz ücretsiz mi?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Evet, PDF Converter Pro tamamen ücretsizdir. Herhangi bir kayıt gerektirmez ve gizli ücret yoktur. Tüm dönüştürme işlemlerini sınırsız olarak kullanabilirsiniz.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Hangi dosya formatlarını destekliyorsunuz?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>PDF dosyalarını aşağıdaki formatlara dönüştürebilirsiniz:</p>
+                            <ul>
+                                <li><strong>Word:</strong> DOC, DOCX</li>
+                                <li><strong>Excel:</strong> XLS, XLSX</li>
+                                <li><strong>PowerPoint:</strong> PPT, PPTX</li>
+                                <li><strong>Resim:</strong> JPG, PNG</li>
+                                <li><strong>Metin:</strong> TXT</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Maksimum dosya boyutu nedir?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Tek bir dosya için maksimum boyut 50MB'dır. Daha büyük dosyalar için dosyanızı bölerek yükleyebilir veya PDF sıkıştırma özelliğimizi kullanabilirsiniz.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conversion Questions -->
+                <div class="faq-section" data-category="conversion">
+                    <h2 class="section-title">Dönüştürme İşlemleri</h2>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Dönüştürme işlemi ne kadar sürer?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Dönüştürme süresi dosya boyutuna ve karmaşıklığına bağlıdır. Genellikle:</p>
+                            <ul>
+                                <li>Küçük dosyalar (1-5MB): 5-15 saniye</li>
+                                <li>Orta boyut dosyalar (5-20MB): 15-60 saniye</li>
+                                <li>Büyük dosyalar (20-50MB): 1-3 dakika</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Dönüştürme kalitesi nasıl?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Dönüştürme kalitemiz endüstri standardında yüksektir. Metin, tablolar, resimler ve formatlar mümkün olduğunca korunur. Ancak bazı karmaşık PDF'lerde küçük format değişiklikleri olabilir.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Şifreli PDF'leri dönüştürebilir miyim?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Hayır, şifreli veya korumalı PDF dosyalarını dönüştüremeyiz. Güvenlik nedeniyle şifreli dosyalar işlenmez. Önce PDF'inizin şifresini kaldırmanız gerekir.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Birden fazla dosyayı aynı anda dönüştürebilir miyim?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Evet, aynı anda birden fazla PDF dosyası yükleyebilir ve dönüştürebilirsiniz. Tüm dosyalar aynı formata dönüştürülür ve tek bir ZIP dosyası olarak indirilir.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Security Questions -->
+                <div class="faq-section" data-category="security">
+                    <h2 class="section-title">Güvenlik ve Gizlilik</h2>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Dosyalarım güvenli mi?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Evet, dosyalarınız tamamen güvenlidir. Yüklediğiniz dosyalar sunucularımızda saklanmaz ve dönüştürme işlemi tamamlandıktan sonra otomatik olarak silinir. SSL şifreleme kullanarak verilerinizi koruyoruz.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Dosyalarımı üçüncü taraflarla paylaşıyor musunuz?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Hayır, kesinlikle. Dosyalarınızı hiçbir üçüncü taraf ile paylaşmayız. Tüm işlemler otomatik olarak gerçekleşir ve hiçbir insan müdahalesi olmaz.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Hangi güvenlik önlemlerini alıyorsunuz?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Güvenlik önlemlerimiz:</p>
+                            <ul>
+                                <li>SSL/TLS şifreleme</li>
+                                <li>Otomatik dosya silme</li>
+                                <li>Güvenli sunucu altyapısı</li>
+                                <li>Düzenli güvenlik güncellemeleri</li>
+                                <li>Veri sızıntısı önleme</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Questions -->
+                <div class="faq-section" data-category="technical">
+                    <h2 class="section-title">Teknik Sorular</h2>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Hangi tarayıcıları destekliyorsunuz?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Tüm modern tarayıcıları destekliyoruz:</p>
+                            <ul>
+                                <li>Google Chrome (önerilen)</li>
+                                <li>Mozilla Firefox</li>
+                                <li>Safari</li>
+                                <li>Microsoft Edge</li>
+                                <li>Opera</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Mobil cihazlarda çalışır mı?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Evet, hizmetimiz tamamen mobil uyumludur. iOS ve Android cihazlarda sorunsuz çalışır. Responsive tasarım sayesinde tüm ekran boyutlarında mükemmel görünür.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Dönüştürme işlemi başarısız olursa ne yapmalıyım?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Dönüştürme başarısız olursa:</p>
+                            <ul>
+                                <li>Dosya boyutunu kontrol edin (50MB altında olmalı)</li>
+                                <li>PDF'in şifreli olmadığından emin olun</li>
+                                <li>Dosyayı yeniden yüklemeyi deneyin</li>
+                                <li>Farklı bir tarayıcı kullanın</li>
+                                <li>İnternet bağlantınızı kontrol edin</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Billing Questions -->
+                <div class="faq-section" data-category="billing">
+                    <h2 class="section-title">Faturalandırma</h2>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Hizmetiniz gerçekten ücretsiz mi?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Evet, PDF Converter Pro tamamen ücretsizdir. Hiçbir gizli ücret, abonelik veya kredi kartı bilgisi gerektirmez. Tüm özelliklerimizi sınırsız olarak kullanabilirsiniz.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Gelecekte ücretli hale gelecek mi?</h3>
+                            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Şu anda böyle bir planımız yok. Hizmetimizi ücretsiz tutmaya devam etmeyi planlıyoruz. Herhangi bir değişiklik olursa, kullanıcılarımızı önceden bilgilendiririz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="contact-section">
+                <div class="contact-card">
+                    <h2>Sorunuzu Bulamadınız mı?</h2>
+                    <p>Merak ettiğiniz başka bir konu varsa bizimle iletişime geçin. Size yardımcı olmaktan mutluluk duyarız.</p>
+                    <a href="../contact/index.html" class="btn btn-primary">İletişime Geç</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PDF Converter Pro</h3>
+                    <p>Profesyonel PDF dönüştürme çözümleri</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="../index.html">Ana Sayfa</a></li>
+                        <li><a href="../converter/index.html">Dönüştürücü</a></li>
+                        <li><a href="../about/index.html">Hakkımızda</a></li>
+                        <li><a href="../contact/index.html">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Destek</h4>
+                    <ul>
+                        <li><a href="index.html">SSS</a></li>
+                        <li><a href="../help/index.html">Yardım</a></li>
+                        <li><a href="../terms/index.html">Kullanım Koşulları</a></li>
+                        <li><a href="../privacy/index.html">Gizlilik Politikası</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>İletişim</h4>
+                    <p>info@pdfconverterpro.com</p>
+                    <p>+90 (212) 555 0123</p>
+                    <p>İstanbul, Türkiye</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PDF Converter Pro. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/language.js"></script>
+    <script src="../assets/js/mobile.js"></script>
+    <script src="../assets/js/ui.js"></script>
+    <script src="../assets/js/faq.js"></script>
+</body>
+</html>

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yardım Merkezi - PDF Converter Pro</title>
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/help.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>PDF Converter Pro</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Ana Sayfa</a>
+                <a href="../converter/index.html" class="nav-link">Dönüştürücü</a>
+                <a href="../about/index.html" class="nav-link">Hakkımızda</a>
+                <a href="../contact/index.html" class="nav-link">İletişim</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-controls">
+                <div class="language-selector">
+                    <button class="lang-btn" id="langBtn">
+                        <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        <span class="current-lang">TR</span>
+                    </button>
+                    <div class="lang-menu" id="langMenu">
+                        <a href="#" class="lang-option" data-lang="tr">Türkçe</a>
+                        <a href="#" class="lang-option" data-lang="en">English</a>
+                    </div>
+                </div>
+                <div class="theme-toggle">
+                    <label class="switch">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="../index.html" class="nav-link">Ana Sayfa</a>
+        <a href="../converter/index.html" class="nav-link">Dönüştürücü</a>
+        <a href="../about/index.html" class="nav-link">Hakkımızda</a>
+        <a href="../contact/index.html" class="nav-link">İletişim</a>
+    </div>
+
+    <!-- Main Content -->
+    <main class="help-main">
+        <div class="container">
+            <!-- Hero Section -->
+            <div class="help-hero">
+                <h1 class="hero-title">Yardım Merkezi</h1>
+                <p class="hero-description">
+                    PDF Converter Pro'yu nasıl kullanacağınızı öğrenin ve sorunlarınızı çözün
+                </p>
+            </div>
+
+            <!-- Quick Help Cards -->
+            <div class="quick-help">
+                <div class="help-card">
+                    <div class="help-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14,2 14,8 20,8"/>
+                        </svg>
+                    </div>
+                    <h3>Başlangıç Rehberi</h3>
+                    <p>PDF Converter Pro'yu nasıl kullanacağınızı adım adım öğrenin</p>
+                    <a href="#getting-started" class="help-link">Rehberi Görüntüle</a>
+                </div>
+
+                <div class="help-card">
+                    <div class="help-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v6m0 6v6m11-7h-6m-6 0H1"/>
+                        </svg>
+                    </div>
+                    <h3>Sıkça Sorulan Sorular</h3>
+                    <p>En çok merak edilen soruların cevaplarını bulun</p>
+                    <a href="../faq/index.html" class="help-link">SSS'yi Görüntüle</a>
+                </div>
+
+                <div class="help-card">
+                    <div class="help-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12l2 2 4-4"/>
+                            <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"/>
+                            <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"/>
+                            <path d="M12 3c0 1-1 3-3 3s-3-2-3-3 1-3 3-3 3 2 3 3"/>
+                            <path d="M12 21c0-1 1-3 3-3s3 2 3 3-1 3-3 3-3-2-3-3"/>
+                        </svg>
+                    </div>
+                    <h3>Sorun Giderme</h3>
+                    <p>Yaygın sorunları nasıl çözeceğinizi öğrenin</p>
+                    <a href="#troubleshooting" class="help-link">Sorun Giderme</a>
+                </div>
+
+                <div class="help-card">
+                    <div class="help-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7,10 12,15 17,10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                    </div>
+                    <h3>Video Eğitimler</h3>
+                    <p>Görsel rehberlerle öğrenin</p>
+                    <a href="#video-tutorials" class="help-link">Videoları İzle</a>
+                </div>
+            </div>
+
+            <!-- Help Content -->
+            <div class="help-content">
+                <!-- Getting Started -->
+                <section id="getting-started" class="help-section">
+                    <h2>Başlangıç Rehberi</h2>
+                    
+                    <div class="help-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Dönüştürücü Sayfasına Gidin</h3>
+                            <p>PDF dönüştürme özelliği yakında eklenecek. Şu anda geliştirme aşamasındadır.</p>
+                        </div>
+                    </div>
+
+                    <div class="help-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Dönüştürme Türünü Seçin</h3>
+                            <p>İhtiyacınıza göre dönüştürme türünü seçin:</p>
+                            <ul>
+                                <li><strong>PDF'den Word'e:</strong> PDF'i düzenlenebilir Word belgesine dönüştürün</li>
+                                <li><strong>PDF'den Excel'e:</strong> PDF tablolarını Excel formatına çevirin</li>
+                                <li><strong>PDF'den PowerPoint'e:</strong> PDF sunumlarını PowerPoint'e dönüştürün</li>
+                                <li><strong>PDF'den Resme:</strong> PDF sayfalarını resim formatına çevirin</li>
+                                <li><strong>PDF Birleştir:</strong> Birden fazla PDF'i tek dosyada birleştirin</li>
+                                <li><strong>PDF Sıkıştır:</strong> PDF dosya boyutunu küçültün</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="help-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Dosyanızı Yükleyin</h3>
+                            <p>PDF dosyanızı yüklemek için:</p>
+                            <ul>
+                                <li>Dosyayı sürükleyip bırakın</li>
+                                <li>Veya "Dosya Seç" butonuna tıklayın</li>
+                                <li>Maksimum dosya boyutu: 50MB</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="help-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Format Seçeneklerini Ayarlayın</h3>
+                            <p>Dönüştürme seçeneklerini belirleyin:</p>
+                            <ul>
+                                <li>Çıktı formatını seçin (DOCX, XLSX, vb.)</li>
+                                <li>Sayfa aralığını belirleyin (isteğe bağlı)</li>
+                                <li>Kalite ayarlarını yapın</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="help-step">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h3>Dönüştürme İşlemini Başlatın</h3>
+                            <p>"Dönüştürmeye Başla" butonuna tıklayın ve işlemin tamamlanmasını bekleyin.</p>
+                        </div>
+                    </div>
+
+                    <div class="help-step">
+                        <div class="step-number">6</div>
+                        <div class="step-content">
+                            <h3>Dosyanızı İndirin</h3>
+                            <p>Dönüştürme tamamlandığında "İndir" butonuna tıklayarak dosyanızı bilgisayarınıza kaydedin.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Troubleshooting -->
+                <section id="troubleshooting" class="help-section">
+                    <h2>Sorun Giderme</h2>
+                    
+                    <div class="troubleshoot-item">
+                        <h3>Dosya yüklenmiyor</h3>
+                        <div class="troubleshoot-solution">
+                            <p><strong>Olası nedenler ve çözümler:</strong></p>
+                            <ul>
+                                <li>Dosya boyutu 50MB'dan büyük → Dosyayı sıkıştırın veya bölün</li>
+                                <li>Dosya bozuk → Farklı bir PDF dosyası deneyin</li>
+                                <li>İnternet bağlantısı yavaş → Bağlantınızı kontrol edin</li>
+                                <li>Tarayıcı sorunu → Farklı bir tarayıcı deneyin</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="troubleshoot-item">
+                        <h3>Dönüştürme başarısız oluyor</h3>
+                        <div class="troubleshoot-solution">
+                            <p><strong>Olası nedenler ve çözümler:</strong></p>
+                            <ul>
+                                <li>PDF şifreli → Şifreyi kaldırın</li>
+                                <li>PDF korumalı → Korumayı kaldırın</li>
+                                <li>Dosya formatı desteklenmiyor → Farklı bir PDF deneyin</li>
+                                <li>Sunucu yoğunluğu → Birkaç dakika sonra tekrar deneyin</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="troubleshoot-item">
+                        <h3>Dönüştürülen dosya bozuk</h3>
+                        <div class="troubleshoot-solution">
+                            <p><strong>Olası nedenler ve çözümler:</strong></p>
+                            <ul>
+                                <li>Orijinal PDF karmaşık → Daha basit bir PDF deneyin</li>
+                                <li>Format uyumsuzluğu → Farklı çıktı formatı seçin</li>
+                                <li>Kalite ayarları → Yüksek kalite seçeneğini deneyin</li>
+                                <li>Dosya indirme sorunu → İndirme işlemini tekrarlayın</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="troubleshoot-item">
+                        <h3>Sayfa yüklenmiyor</h3>
+                        <div class="troubleshoot-solution">
+                            <p><strong>Olası nedenler ve çözümler:</strong></p>
+                            <ul>
+                                <li>Tarayıcı önbelleği → Sayfayı yenileyin (Ctrl+F5)</li>
+                                <li>JavaScript kapalı → JavaScript'i etkinleştirin</li>
+                                <li>Güvenlik duvarı → Güvenlik duvarı ayarlarını kontrol edin</li>
+                                <li>Eski tarayıcı → Tarayıcınızı güncelleyin</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Video Tutorials -->
+                <section id="video-tutorials" class="help-section">
+                    <h2>Video Eğitimler</h2>
+                    
+                    <div class="video-grid">
+                        <div class="video-item">
+                            <div class="video-thumbnail">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="5,3 19,12 5,21"/>
+                                </svg>
+                            </div>
+                            <h3>PDF'den Word'e Dönüştürme</h3>
+                            <p>PDF dosyalarınızı Word formatına nasıl dönüştüreceğinizi öğrenin</p>
+                            <span class="video-duration">3:45</span>
+                        </div>
+
+                        <div class="video-item">
+                            <div class="video-thumbnail">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="5,3 19,12 5,21"/>
+                                </svg>
+                            </div>
+                            <h3>PDF Birleştirme İşlemi</h3>
+                            <p>Birden fazla PDF dosyasını tek dosyada nasıl birleştireceğinizi görün</p>
+                            <span class="video-duration">2:30</span>
+                        </div>
+
+                        <div class="video-item">
+                            <div class="video-thumbnail">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="5,3 19,12 5,21"/>
+                                </svg>
+                            </div>
+                            <h3>PDF Sıkıştırma Rehberi</h3>
+                            <p>PDF dosya boyutunu nasıl küçülteceğinizi öğrenin</p>
+                            <span class="video-duration">4:15</span>
+                        </div>
+
+                        <div class="video-item">
+                            <div class="video-thumbnail">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="5,3 19,12 5,21"/>
+                                </svg>
+                            </div>
+                            <h3>Mobil Kullanım</h3>
+                            <p>Telefon ve tablette PDF dönüştürme işlemlerini nasıl yapacağınızı görün</p>
+                            <span class="video-duration">3:20</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tips and Tricks -->
+                <section class="help-section">
+                    <h2>İpuçları ve Püf Noktaları</h2>
+                    
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <div class="tip-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                                </svg>
+                            </div>
+                            <h3>En İyi Kalite İçin</h3>
+                            <p>Yüksek kaliteli dönüştürme için orijinal PDF'inizin net ve okunabilir olduğundan emin olun.</p>
+                        </div>
+
+                        <div class="tip-card">
+                            <div class="tip-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <h3>Hızlı İşlem</h3>
+                            <p>Daha hızlı dönüştürme için dosya boyutunu küçültün ve gereksiz sayfaları çıkarın.</p>
+                        </div>
+
+                        <div class="tip-card">
+                            <div class="tip-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <h3>Güvenlik</h3>
+                            <p>Hassas bilgiler içeren dosyaları dönüştürdükten sonra tarayıcı geçmişini temizleyin.</p>
+                        </div>
+
+                        <div class="tip-card">
+                            <div class="tip-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <h3>Format Seçimi</h3>
+                            <p>Düzenleme yapmak istiyorsanız DOCX, sadece görüntülemek için PDF formatını tercih edin.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Contact Support -->
+            <div class="support-section">
+                <div class="support-card">
+                    <h2>Hala Yardıma İhtiyacınız Var mı?</h2>
+                    <p>Yukarıdaki rehberler sorununuzu çözmediyse, destek ekibimizle iletişime geçin. Size en kısa sürede yardımcı olmaktan mutluluk duyarız.</p>
+                    <div class="support-actions">
+                        <a href="../contact/index.html" class="btn btn-primary">Destek İletişim</a>
+                        <a href="../faq/index.html" class="btn btn-secondary">SSS'yi Görüntüle</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PDF Converter Pro</h3>
+                    <p>Profesyonel PDF dönüştürme çözümleri</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="../index.html">Ana Sayfa</a></li>
+                        <li><a href="../converter/index.html">Dönüştürücü</a></li>
+                        <li><a href="../about/index.html">Hakkımızda</a></li>
+                        <li><a href="../contact/index.html">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Destek</h4>
+                    <ul>
+                        <li><a href="index.html">Yardım</a></li>
+                        <li><a href="../faq/index.html">SSS</a></li>
+                        <li><a href="../terms/index.html">Kullanım Koşulları</a></li>
+                        <li><a href="../privacy/index.html">Gizlilik Politikası</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>İletişim</h4>
+                    <p>info@pdfconverterpro.com</p>
+                    <p>+90 (212) 555 0123</p>
+                    <p>İstanbul, Türkiye</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PDF Converter Pro. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/language.js"></script>
+    <script src="../assets/js/mobile.js"></script>
+    <script src="../assets/js/ui.js"></script>
+    <script src="../assets/js/help.js"></script>
+</body>
+</html>

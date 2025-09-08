@@ -1,0 +1,332 @@
+/* Privacy Page Specific Styles */
+
+/* Privacy Main */
+.privacy-main {
+  padding: 120px 0 var(--spacing-3xl);
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+}
+
+/* Privacy Hero */
+.privacy-hero {
+  text-align: center;
+  margin-bottom: var(--spacing-3xl);
+}
+
+.privacy-hero .hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.privacy-hero .hero-description {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  max-width: 800px;
+  margin: 0 auto var(--spacing-lg);
+  line-height: 1.7;
+}
+
+.last-updated {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  background: var(--bg-card);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-primary);
+  font-size: 0.875rem;
+}
+
+.update-label {
+  color: var(--text-secondary);
+}
+
+.update-date {
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+/* Table of Contents */
+.toc-section {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  margin-bottom: var(--spacing-3xl);
+  border: 1px solid var(--border-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.toc-header {
+  margin-bottom: var(--spacing-lg);
+}
+
+.toc-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.toc-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-sm);
+}
+
+.toc-item {
+  display: block;
+  padding: var(--spacing-sm) var(--spacing-md);
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  transition: var(--transition-fast);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.toc-item:hover {
+  background: var(--bg-secondary);
+  color: var(--primary-color);
+}
+
+.toc-item.active {
+  background: var(--primary-color);
+  color: var(--text-inverse);
+}
+
+/* Privacy Content */
+.privacy-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.privacy-section {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-2xl);
+  margin-bottom: var(--spacing-2xl);
+  border: 1px solid var(--border-primary);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-fast);
+}
+
+.privacy-section:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.privacy-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-xl);
+  color: var(--text-primary);
+  border-bottom: 2px solid var(--border-primary);
+  padding-bottom: var(--spacing-md);
+}
+
+.privacy-section h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+  color: var(--text-primary);
+}
+
+.privacy-section h3:first-child {
+  margin-top: 0;
+}
+
+.privacy-section h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+  color: var(--text-primary);
+}
+
+.privacy-section p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: var(--spacing-md);
+}
+
+.privacy-section ul {
+  margin-bottom: var(--spacing-md);
+  padding-left: var(--spacing-lg);
+}
+
+.privacy-section li {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: var(--spacing-sm);
+}
+
+.privacy-section li strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Cookie Types */
+.cookie-types {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+}
+
+.cookie-type {
+  background: var(--bg-secondary);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-primary);
+}
+
+.cookie-type h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+  color: var(--primary-color);
+}
+
+.cookie-type p {
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+/* Contact Info */
+.contact-info {
+  background: var(--bg-secondary);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-primary);
+  margin-top: var(--spacing-lg);
+}
+
+.contact-item {
+  margin-bottom: var(--spacing-sm);
+  font-size: 0.875rem;
+}
+
+.contact-item:last-child {
+  margin-bottom: 0;
+}
+
+.contact-item strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Privacy CTA */
+.privacy-cta {
+  text-align: center;
+  padding: var(--spacing-3xl) 0;
+  background: var(--gradient-primary);
+  color: var(--text-inverse);
+  margin-top: var(--spacing-3xl);
+  border-radius: var(--radius-2xl);
+}
+
+.cta-content h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-content p {
+  font-size: 1.125rem;
+  margin-bottom: var(--spacing-xl);
+  opacity: 0.9;
+}
+
+/* Reading Progress */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--bg-tertiary);
+  z-index: 1000;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  width: 0%;
+  transition: width 0.1s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .privacy-hero .hero-title {
+    font-size: 2rem;
+  }
+  
+  .privacy-hero .hero-description {
+    font-size: 1rem;
+  }
+  
+  .toc-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .privacy-section {
+    padding: var(--spacing-lg);
+  }
+  
+  .privacy-section h2 {
+    font-size: 1.5rem;
+  }
+  
+  .privacy-section h3 {
+    font-size: 1.125rem;
+  }
+  
+  .cookie-types {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+  
+  .cta-content h2 {
+    font-size: 1.5rem;
+  }
+  
+  .cta-content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .privacy-main {
+    padding: 100px 0 var(--spacing-2xl);
+  }
+  
+  .privacy-hero {
+    margin-bottom: var(--spacing-2xl);
+  }
+  
+  .toc-section {
+    padding: var(--spacing-lg);
+  }
+  
+  .privacy-section {
+    padding: var(--spacing-md);
+  }
+  
+  .privacy-section h2 {
+    font-size: 1.25rem;
+  }
+  
+  .privacy-section h3 {
+    font-size: 1rem;
+  }
+  
+  .last-updated {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+}
+
